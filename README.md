@@ -29,33 +29,6 @@ Join the community:
 | Tiger IT | ...  | ...         | [Tiger IT](https://www.tigerit.com/) | [Tiger IT Bangladesh LTD](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
 | Inument  | ...  | ...         | [Inument](https://inument.com/)      | [Inument](https://www.linkedin.com/company/inument/?originalSubdomain=bd)               |
 
-## Contributing
-
-Contributions are welcome.
-
-You can help by:
-
-- Adding a missing company
-- Correcting outdated or inaccurate information
-- Improving company descriptions
-- Adding or correcting a company's type
-- Fixing formatting, spelling, or broken links
-
-Before submitting a company, please make sure that:
-
-- The company is based in Bangladesh or has significant operations in Bangladesh.
-- Software or technology is a major part of its business.
-- The company has an official website or another reliable source confirming its information.
-- The company is not already listed in the repository.
-
-You can contribute by opening an issue or submitting a pull request.
-
-## Disclaimer
-
-The inclusion of a company in this repository does not represent an endorsement by BDDevs or the repository maintainers.
-
-Company information may change over time. Contributors are encouraged to provide accurate and verifiable information whenever possible.
-
 ## License
 
 This project is open source. Licensing information will be added soon.
