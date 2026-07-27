@@ -1,4 +1,4 @@
-## Disclaimer
+# Disclaimer
 
 The inclusion of a company in this repository does not represent an endorsement by BDDevs or the repository maintainers.
 
