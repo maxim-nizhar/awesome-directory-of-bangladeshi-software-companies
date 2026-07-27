@@ -6,17 +6,23 @@ A community-curated directory of software and technology companies based in Bang
 
 This project is created and maintained by members of **BDDevs**, a community for Bangladeshi developers.
 
-Join the community:
-
+Join us:
 - [BDDevs on Reddit](https://www.reddit.com/r/BDDevs/)
 - [BDDevs Discord Server](https://discord.gg/krnUccPJST)
 
+## Acknowledgements
+
+> A heartfelt thank-you to **Tahanima Apu** for compiling and publishing the salary information. Full credit for the salary section goes to her and her blog post, [Salary Ranges Offered by Bangladeshi Software Companies for Different Positions](https://tahanima.github.io/salary-ranges-offered-by-bangladeshi-software-companies-for-different-positions/).
+
+
+> We also gratefully acknowledge [MBSTUPC/tech-companies-in-bangladesh](https://github.com/MBSTUPC/tech-companies-in-bangladesh). Full credit for the company website links, LinkedIn profiles, and addresses goes to its contributors.
+
 ## Companies
 
-This table combines company directory information with reported salary records. Each salary record has its own row; `—` means that the source data does not provide that field.
+`—` means that information is not currently available.
 
 > [!NOTE]
-> Salaries are community-reported and may be approximate or outdated. Currency formatting has been standardized to Bangladeshi taka without changing the reported values. Company aliases are merged only when they are clear legal or naming variants.
+> Salaries are community-reported and may be approximate or outdated. Currency formatting has been standardized to Bangladeshi taka without changing the reported values.
 
 | # | Company | Role | Salary | Technology | Web Link | LinkedIn | Location |
 | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -458,11 +464,6 @@ This table combines company directory information with reported salary records. 
 | 436 | XpeedLab | — | — | nodeJS, ReactJS, Angular, Java, Flutter, MongoDB | [Website](<https://xpeedlab.tech/>) | — | 1207, Mohammadia Housing Ltd, Road: 7, Dhaka 1207 |
 | 437 | YOTECH Limited | — | — | JavaScript, Node, Angular, React, Next, MongoDB, Android, Flutter, iOS | [Website](<https://www.yotech.ltd>) | — | Bangladesh Office9/A-2 8th floor, Ananda Tower Shopping Complex, Dhupadighir Uttor Par, Sylhet. |
 | 438 | Zaynax Limited | — | — | JavaScript, Node, React, Next, MongoDB, Android, iOS | [Website](<http://www.zaynax.com>) | — | House 3, Road 20, Gulshan Circle 1, Bashati Dream Apartment, Suite A-7, 7th Floor, Dhaka 1212 |
-
-## Data sources
-
-- Company details: [MBSTUPC/tech-companies-in-bangladesh](https://github.com/MBSTUPC/tech-companies-in-bangladesh)
-- Salary records: `tahanima_salary/salaries.txt`
 
 ## Contributing
 
