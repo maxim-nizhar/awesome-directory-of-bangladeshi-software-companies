@@ -23,9 +23,11 @@ Join the community:
 
 > The **Type** field is optional. If you are unsure about a company's category, use `Uncategorized`. Another contributor can update it later.
 
-| Company | Type | Description | Website | LinkedIn |
-|---|---|---|---|---|
-| Example Company | Product | A brief description of the company. | [Website](https://example.com) | [LinkedIn](https://linkedin.com/) |
+| Company  | Type | Description | Website                              | LinkedIn                                                                                |
+| -------- | ---- | ----------- | ------------------------------------ | --------------------------------------------------------------------------------------- |
+| Cefalo   | ...  | ...         | [Cefalo](https://www.cefalo.com/en/) | [Cefalo Bangladesh LTD](https://www.linkedin.com/showcase/cefalobangladesh/)            |
+| Tiger IT | ...  | ...         | [Tiger IT](https://www.tigerit.com/) | [Tiger IT Bangladesh LTD](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
+| Inument  | ...  | ...         | [Inument](https://inument.com/)      | [Inument](https://www.linkedin.com/company/inument/?originalSubdomain=bd)               |
 
 ## Contributing
 
