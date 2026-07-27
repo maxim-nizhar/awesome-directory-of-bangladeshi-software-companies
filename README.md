@@ -4,6 +4,16 @@ A community-curated directory of software and technology companies based in Bang
 
 This project aims to make it easier for developers, students, job seekers, and technology enthusiasts to discover companies operating across Bangladesh’s growing software industry.
 
+## Companies
+
+| Company  | Type | Description | Website                              | LinkedIn                                                                                |
+| -------- | ---- | ----------- | ------------------------------------ | --------------------------------------------------------------------------------------- |
+| Cefalo   | ...  | ...         | [Cefalo](https://www.cefalo.com/en/) | [Cefalo Bangladesh LTD](https://www.linkedin.com/showcase/cefalobangladesh/)            |
+| Tiger IT | ...  | ...         | [Tiger IT](https://www.tigerit.com/) | [Tiger IT Bangladesh LTD](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
+| Inument  | ...  | ...         | [Inument](https://inument.com/)      | [Inument](https://www.linkedin.com/company/inument/?originalSubdomain=bd)               |
+
+> The **Type** field is optional. If you are unsure about a company's category, use `Uncategorized`. Another contributor can update it later.
+
 ## About the Project
 
 Bangladesh has a large and rapidly growing technology ecosystem, but information about its software companies is often scattered across different websites and platforms.
@@ -18,16 +28,6 @@ Join the community:
 
 - [BDDevs on Reddit](https://www.reddit.com/r/BDDevs/)
 - [BDDevs Discord Server](https://discord.gg/krnUccPJST)
-
-## Companies
-
-> The **Type** field is optional. If you are unsure about a company's category, use `Uncategorized`. Another contributor can update it later.
-
-| Company  | Type | Description | Website                              | LinkedIn                                                                                |
-| -------- | ---- | ----------- | ------------------------------------ | --------------------------------------------------------------------------------------- |
-| Cefalo   | ...  | ...         | [Cefalo](https://www.cefalo.com/en/) | [Cefalo Bangladesh LTD](https://www.linkedin.com/showcase/cefalobangladesh/)            |
-| Tiger IT | ...  | ...         | [Tiger IT](https://www.tigerit.com/) | [Tiger IT Bangladesh LTD](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
-| Inument  | ...  | ...         | [Inument](https://inument.com/)      | [Inument](https://www.linkedin.com/company/inument/?originalSubdomain=bd)               |
 
 ## License
 
