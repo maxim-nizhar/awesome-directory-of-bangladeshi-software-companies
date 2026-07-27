@@ -26,9 +26,10 @@ Before submitting a company, please make sure that:
 
 # Company Type
 
-- E-commerce/SaaS
+- E-Commerce/SaaS
 - Game Development
 - Blockchain/Crypto
+- Security
 - AI
 
 The categories above are not exhaustive. Please open a pull request to add missing type.

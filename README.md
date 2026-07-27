@@ -6,13 +6,11 @@ This project aims to make it easier for developers, students, job seekers, and t
 
 ## Companies
 
-| Company  | Type | Description | Website                              | LinkedIn                                                                                |
-| -------- | ---- | ----------- | ------------------------------------ | --------------------------------------------------------------------------------------- |
-| Cefalo   | ...  | ...         | [Cefalo](https://www.cefalo.com/en/) | [Cefalo Bangladesh LTD](https://www.linkedin.com/showcase/cefalobangladesh/)            |
-| Tiger IT | ...  | ...         | [Tiger IT](https://www.tigerit.com/) | [Tiger IT Bangladesh LTD](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
-| Inument  | ...  | ...         | [Inument](https://inument.com/)      | [Inument](https://www.linkedin.com/company/inument/?originalSubdomain=bd)               |
-
-> The **Type** field is optional. If you are unsure about a company's category, use `Uncategorized`. Another contributor can update it later.
+| Company  | Type       | Technology                       | Link                                                                                                              |
+| -------- | ---------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Cefalo   | E-Commerce | Android, React-Native, WordPress | [Website](https://www.cefalo.com/en/) <br> [LinkedIn](https://www.linkedin.com/showcase/cefalobangladesh/)        |
+| Inument  | AI         | Python                           | [Website](https://inument.com/) <br> [LinkedIn](https://www.linkedin.com/company/inument/?originalSubdomain=bd)   |
+| Tiger IT | Security   | Java                             | [Website](https://www.tigerit.com/) <br> [LinkedIn](https://www.linkedin.com/company/tigerit-bangladesh-limited/) |
 
 ## About the Project
 
