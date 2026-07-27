@@ -12,10 +12,10 @@ Join us:
 
 ## Acknowledgements
 
-> A heartfelt thank-you to **Tahanima Apu** for compiling and publishing the salary information. Full credit for the salary section goes to her and her blog post, [Salary Ranges Offered by Bangladeshi Software Companies for Different Positions](https://tahanima.github.io/salary-ranges-offered-by-bangladeshi-software-companies-for-different-positions/).
+> A heartfelt thank-you to **Tahanima Apu** for compiling and publishing the salary information. Full credit for the salary section goes to her and her blog post, [Salary Ranges Offered by Bangladeshi Software Companies for Different Positions](https://tahanima.github.io/salary-ranges-offered-by-bangladeshi-software-companies-for-different-positions/). Rights to the salary information remain with the original author; see [Third-Party Notices](THIRD_PARTY_NOTICES.md) for details.
 
 
-> We also gratefully acknowledge [MBSTUPC/tech-companies-in-bangladesh](https://github.com/MBSTUPC/tech-companies-in-bangladesh). Full credit for the company website links, LinkedIn profiles, and addresses goes to its contributors.
+> We also gratefully acknowledge [MBSTUPC/tech-companies-in-bangladesh](https://github.com/MBSTUPC/tech-companies-in-bangladesh). Full credit for the company website links, LinkedIn profiles, technologies, and addresses goes to its contributors. This material was adapted under the MIT License, whose original copyright and license notice are preserved in [Third-Party Notices](THIRD_PARTY_NOTICES.md).
 
 ## Companies
 
@@ -475,4 +475,4 @@ See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## License
 
-This project is licensed under [CC BY 4.0](LICENSE).
+Except for third-party material identified in [Third-Party Notices](THIRD_PARTY_NOTICES.md), the original content of this project is licensed under [CC BY 4.0](LICENSE). Third-party material remains subject to its original license or terms.
