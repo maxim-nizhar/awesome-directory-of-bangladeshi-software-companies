@@ -21,37 +21,11 @@ Join the community:
 
 ## Companies
 
-> The directory is currently under development. More companies and categories will be added gradually.
+> The **Type** field is optional. If you are unsure about a company's category, use `Uncategorized`. Another contributor can update it later.
 
-### Product-Based Companies
-
-| Company | Description | Website |
-|---|---|---|
-| Coming soon | — | — |
-
-### Software Development and IT Service Companies
-
-| Company | Description | Website |
-|---|---|---|
-| Coming soon | — | — |
-
-### Startups
-
-| Company | Description | Website |
-|---|---|---|
-| Coming soon | — | — |
-
-### Fintech Companies
-
-| Company | Description | Website |
-|---|---|---|
-| Coming soon | — | — |
-
-### Game Development Companies
-
-| Company | Description | Website |
-|---|---|---|
-| Coming soon | — | — |
+| Company | Type | Description | Website | LinkedIn |
+|---|---|---|---|---|
+| Example Company | Product | A brief description of the company. | [Website](https://example.com) | [LinkedIn](https://linkedin.com/) |
 
 ## Contributing
 
@@ -62,7 +36,7 @@ You can help by:
 - Adding a missing company
 - Correcting outdated or inaccurate information
 - Improving company descriptions
-- Suggesting new categories
+- Adding or correcting a company's type
 - Fixing formatting, spelling, or broken links
 
 Before submitting a company, please make sure that:
