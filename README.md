@@ -2,22 +2,15 @@
 
 A community-curated directory of software and technology companies based in Bangladesh.
 
-This project aims to make it easier for developers, students, job seekers, and technology enthusiasts to discover companies operating across Bangladesh’s growing software industry.
-
-## About the Project
-
-Bangladesh has a large and rapidly growing technology ecosystem, but information about its software companies is often scattered across different websites and platforms.
-
-This repository brings that information together in one accessible place. The goal is to build a useful and regularly updated directory covering product companies, software service providers, startups, game studios, fintech companies, and other technology-focused organizations.
-
 ## A BDDevs Community Project
 
-This project is created and maintained by members of **BDDevs**, a community for Bangladeshi developers focused on learning, collaboration, career development, and meaningful technical discussions.
+This project is created and maintained by members of **BDDevs**, a community for Bangladeshi developers
 
 Join the community:
 
 - [BDDevs on Reddit](https://www.reddit.com/r/BDDevs/)
 - [BDDevs Discord Server](https://discord.gg/krnUccPJST)
+
 
 ## Companies
 
