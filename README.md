@@ -1,6 +1,6 @@
 # Awesome Bangladeshi Software Companies
 
-A community-curated directory of software and technology companies based in Bangladesh.
+A community-curated directory of software and technology companies in Bangladesh, featuring reported salary ranges and useful company links.
 
 ## A BDDevs Community Project
 
