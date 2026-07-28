@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 
 plt.style.use('ggplot')
 
-path_to_json_data = "data/awesome-bd-companies.json"
+path_to_json_data = "awesome-bd-companies.json"
 
 
 @dataclass
@@ -63,4 +63,4 @@ fig, ax = plt.subplots(figsize=(12, 10))
 plot_technology_freq(counter, 10, ax)
 
 plt.tight_layout()
-fig.savefig("images/in_demand_tech.png")
+fig.savefig("in_demand_tech.png")

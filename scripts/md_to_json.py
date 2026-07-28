@@ -14,7 +14,7 @@ import re
 from dataclasses import asdict, dataclass
 
 path_to_awesome_readme = "README.md"
-output_path = "data/awesome-bd-companies.json"
+output_path = "awesome-bd-companies.json"
 
 
 @dataclass

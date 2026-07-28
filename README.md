@@ -17,13 +17,6 @@ Join us:
 
 > We also gratefully acknowledge [MBSTUPC/tech-companies-in-bangladesh](https://github.com/MBSTUPC/tech-companies-in-bangladesh). Full credit for the company website links, LinkedIn profiles, technologies, and addresses goes to its contributors. This material was adapted under the MIT License, whose original copyright and license notice are preserved in [Third-Party Notices](THIRD_PARTY_NOTICES.md).
 
-## In-Demand Skills/Technologies
-
-![Plot](images/in_demand_tech.png)
-
-The above plot is based on how frequently each technology shows up in the tables below. The data for the plot can be found [here](data/awesome-bd-companies.json)
-
-
 ## Companies
 
 `—` means that information is not currently available.
