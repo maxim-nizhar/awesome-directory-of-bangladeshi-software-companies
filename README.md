@@ -382,95 +382,96 @@ The above plot is based on how frequently each technology shows up in the tables
 | 347 | Sheba Technologies Limited | — | — | Java, C, C++, Android, ASP.NET | [Website](<https://www.shebatech.com.bd/>) | — | 8th Floor, Khawaja Tower, 95 Mohakhali C/A, Dhaka 1212 |
 | 348 | ShellBeeHaken | Associate Software Engineer | ৳40,001–৳50,000 | Java, Javascript, React, Next.Js, Electron, React Native, Node, Spring Boot, Rest API, MongoDB, MySQL, Redis, AWS, Lambda, SQS, ElasticSearch | [Website](<https://shellbeehaken.com/>) | — | Level 6 & 7, House 1077, Road 6A, Avenue 8, Mirpur DOHS, Dhaka 1216 |
 | 349 | Shikho Technologies BD Ltd | Junior SQA Engineer | ৳20,001–৳30,000 | — | — | — | — |
-| 350 | Shopup | — | — | JavaScript, Node, React, Ruby on Rails, MongoDB, MySQL, Flutter, AWS, Docker | [Website](<https://shopup.com.bd/>) | — | B112, Road 06, Mohakhali DOHS, Dhaka-1206 |
-| 351 | Silicon Orchard Limited | Junior SQA Engineer | ৳20,001–৳30,000 | PHP, NodeJS, ReactJS, Blockchain, Android, iOS | [Website](<https://www.siliconorchard.com/>) | — | House 01, Avenue 01, Block D, Section 11, Mirpur, Dhaka 1216, Bangladesh |
-| 352 | Singularity Limited | — | — | Web and Mobile application, Virtual, Augmented and Mixed Reality, Motion Graphics, Animation, Visual Effects | [Website](<https://singularitybd.com/>)<br>[Facebook](<https://www.facebook.com/singularity.ltd/>) | [LinkedIn](<https://www.linkedin.com/company/singularity-limited/>) | 138/1, Level 4, Tejgaon I/A, Dhaka 1208, Bangladesh |
-| 353 | SJ Innovation | — | — | React, Objective C, Java, Kotlin, Flutter, Swift, Blockchain | [Website](<https://sjinnovation.com>) | — | House-281/A (Level-1),<br>Road-19/C, New DOHS, Mohakhali, Dhaka-1206 |
-| 354 | SoftBD Ltd. | — | — | Unknown | [Website](<https://softbdltd.com/>) | — | 8th, 11th & 13th Floor, 52/1 Hasan Holdings, New Eskaton Road |
-| 355 | SOFTBOFFIN | — | — | PHP, Laravel, Wordpress, Reactjs, NextJS | [Website](<https://www.softboffin.com>) | — | Vaivai Market, Challabon,Dakshinkhan, Dhaka |
-| 356 | Software Lighthouse | — | — | Go, Flutter, Android, iOS, Unity, Firebase, PostgresSQL, JavaScript, Oracle, Node, PHP, MySQL, WordPress | [Website](<https://softlh.com>)<br>[Facebook](<https://www.facebook.com/softlh2020>)<br>[Basis](<https://basis.org.bd/company-profile/23-04-021>) | [linkedin](<https://www.linkedin.com/company/91137876/>) | https://maps.app.goo.gl/zzyezJTjAi7hVZt89[Flat#1-B, House#12, Road# 2/A, Diabari, Uttara, Dhaka - 1230, Bangladesh].  01758561131 |
-| 357 | SoftwarePeople | — | — | .Net, Java, Spring, Hibernate, AngularJS | [Facebook](<https://www.facebook.com/softwarepeoplewpp>) | — | 3rd Floor, House 76/A, Road 11, Banani, Dhaka |
-| 358 | Softzino Technologies | — | — | Android, iOS, React, React Native, JavaScript, Vue, Flutter | [Website](<https://softzino.com/>) | — | House-50, Level-04, Road-03, Sector-11, Uttara, Dhaka-1230 |
-| 359 | Sonali Polaris FT Limited | — | — | Java, Oracle | [Website](<http://www.spftl.com>) | — | Abedin Tower (7th Floor), 35 Kamal Ataturk Avenue, Banani C/A I Dhaka – 1213, 35 Kemal Ataturk Ave, Dhaka |
-| 360 | SouthTech | — | — | .Net, Java Spring, Android, AngularJS, Visual Basic | [Website](<https://www.southtechgroup.com/>) | [LinkedIn](<https://www.linkedin.com/company/southtechgroup/>) | Dhaka Square, Plot 1, Road 13, Sector 1, Uttara, Dhaka 1230 |
-| 361 | SovWare | — | — | PHP, Laravel, WordPress, JavaScript, ReactJS, Flutter | [Website](<https://www.sovware.com/>) | [LinkedIn](<https://www.linkedin.com/company/sovware/>) | 139, TPL Complex, Signboard, Narayanganj |
-| 362 | SPeeddigit PVT.Ltd | — | — | PHP, Laravel, Wordpress, Reactjs, NextJS | [Website](<https://www.speeddigit.com>) | — | House: 8, Road: 13/A, Sector: 06, Uttara, Dhaka 1230 |
-| 363 | Spring Rain IT | — | — | JavaScript, Node, React, React Native, Android | [Website](<https://springrainit.com>) | — | 7th Floor, Commercial Cove, House 56/C , Road 132, Dhaka 1212, Bangladesh. |
-| 364 | Square Health Ltd. | — | — | Java, Angular, React, Android | [Website](<https://career.squarehealth.com.bd/>) | — | House 18, Road 13, Uttara (Sector 7) Dhaka 1230, Bangladesh |
-| 365 | SSL Wireless | Software Specialist | ৳70,001–৳80,000 | Java, JavaScript, PHP, Laravel, MySQL, JavaScript | [Website](<https://www.sslwireless.com/>) | — | 93 B, New Eskaton Road, Dhaka-1000, Bangladesh |
-| 366 | Startise | UI/UX Designer | ৳30,000–৳50,000 | — | — | — | — |
-| 367 | Startise | Technical Support Engineer | ৳30,000–৳50,000 | — | — | — | — |
-| 368 | Startise | Product Designer | ৳40,000–৳60,000 | — | — | — | — |
-| 369 | Startise | Copywriter | ৳25,000–৳40,000 | — | — | — | — |
-| 370 | Startise | Paid Media Executive | ৳30,000–৳50,000 | — | — | — | — |
-| 371 | Strativ BD Ltd. | Software Engineer (Mid II) | ৳60,001–৳70,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
-| 372 | Strativ BD Ltd. | Intern (Frontend / Backend / SQA) | ৳12,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
-| 373 | Strativ BD Ltd. | Junior Software Engineer | ৳25,000–৳35,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
-| 374 | Streams Tech Inc. | Software QA Engineer | ৳60,001–৳70,000 | ArcGIS-ESRI, AngularJS, .Net, SQL, MongoDB | [Website](<https://streamstech.com.bd>) | — | House No 16, Suite F4 & F3, 23/B Road No 23/B, Dhaka 1213 |
-| 375 | Streams Tech Inc. | Associate Software Engineer | ৳40,001–৳50,000 | ArcGIS-ESRI, AngularJS, .Net, SQL, MongoDB | [Website](<https://streamstech.com.bd>) | — | House No 16, Suite F4 & F3, 23/B Road No 23/B, Dhaka 1213 |
-| 376 | SupreoX Ltd | WordPress Developer Intern | ৳0–৳10,000 | — | — | — | — |
-| 377 | Systems Solutions & Development Technologies Ltd. (SSD-TECH) | — | — | C/C++, PHP, MySQL, Java, Node JS, Big Data, HTML, CSS, Linux | [Website](<https://ssd-tech.io/>) | — | Uday Tower, Level 12, 57 & 57/A, Gulshan Avenue, Dhaka-1212, Bangladesh |
-| 378 | TAPPWARE Solutions Limited | — | — | PHP, CakePHP, Laravel, RabbitMQ, .NET, C#, Django, Java, J2EE, Spring, WordPress, MySQL, MongoDB, PostgreSQL, SQL Server, Oracle, SCSS, LESS, jQuery, VueJS, Android, Ionic, Flutter | [Website](<https://tappware.com/>) | — | SEL Trident Tower ( 14th Floor), 57, Purana Paltan Line, VIP Road, Dhaka, Bangladesh. |
-| 379 | TechCare | — | — | Android, Java, Node | [Website](<https://www.techcarebd.com/>)<br>[Facebook](<https://www.facebook.com/techcarebd/>) | — | 450/A, Road 6A, Avenue 6, Mirpur DOHS, Dhaka 1216, Bangladesh |
-| 380 | TechFlix | — | — | Web development, hosting, google ads, ERP solutions | [Website](<https://www.techflixbd.com>) | — | 6100, Rajshahi |
-| 381 | TechForing Ltd | Jr. Backend Engineer | ৳20,001–৳30,000 | — | — | — | — |
-| 382 | Technext Limited | — | — | HTML, CSS, JavaScript, Bootstrap , React , Next.js , .net core | [Website](<https://technext.it/>) | — | Dhaka Branch : 1/C Shyamoli Rd 1, Dhaka 1216 , Sylhet Branch : Medical Road, Kajolshah, Sylhet - 3100, Bangladesh. (google maps : 24°54'02.9"N 91°51'20.0"E) |
-| 383 | Technohaven Company Limited | — | — | NodeJS, Angular, Rust, React, Android, iOS, Machine Learning, Blockchain | [Website](<https://technohaven.com>) | — | Seleena Bhaban, House #169 (6th Floor), Road #03, Mohakhali DOHS, Dhaka 1206 |
-| 384 | TechnoNext | Software Engineer | ৳40,001–৳70,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
-| 385 | TechnoNext | Jr. SQA Engineer | ৳20,001–৳30,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
-| 386 | TechnoNext | Junior Software Engineer | ৳30,001–৳40,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
-| 387 | TechnoVista Limited | — | — | .NET, C#, Java, J2EE, Spring, PHP, Laravel, CodeIgniter, WordPress, MySQL, PostgreSQL, SQL Server, Oracle, HTML, SCSS, LESS, jQuery, VueJS, Android, Ionic | [Website](<https://technovista.com.bd/>) | — | House: 4, Road: 9/B, Nikunja–1, Khilkhet, Dhaka, Bangladesh. |
-| 388 | Techsist Limited | UI/UX Designer | ৳20,001–৳30,000 | — | — | — | — |
-| 389 | Tekarsh | Junior Software QA Engineer | ৳20,001–৳30,000 | Java, Spring, JavaScript | [Website](<https://tekarsh.com>) | — | House# 259, Level-2, Road# 19, Dhaka 1206 |
-| 390 | Tekarsh | Software QA Engineer | ৳40,001–৳50,000 | Java, Spring, JavaScript | [Website](<https://tekarsh.com>) | — | House# 259, Level-2, Road# 19, Dhaka 1206 |
-| 391 | Telcobright Limited | — | — | Java, Springboot, C#, .Net, JavaScript(React), Android | [Facebook](<https://www.facebook.com/telcobright>) | [LinkedIn](<https://www.linkedin.com/company/telcobright-limited/>) | Venus Complex (Level 5), Middle Badda, Dhaka-1212, Bangladesh |
-| 392 | Telenor Health A\\S | — | — | PHP(Laravel, Drupal), Nodejs(Express, Socket.io), JavaScript(React), Python(Django), iOS, Android | [Website](<https://telenorhealth.com>) | — | House No. 257, Block- B, Road 1, Bashundhara R/A, Dhaka-1229 |
-| 393 | Tero Labs | Engineer | ৳120,000–৳150,000 | — | — | — | — |
-| 394 | Themefic | WordPress Developer | ৳40,001–৳50,000 | — | — | — | — |
-| 395 | Themeperch Limited | — | — | HTML, CSS, Bootstrap, Tailwind CSS, JavaScript, React, Next js, PHP, WordPress | [Website](<https://themeperch.net>) | — | House 346 (2nd floor), Road 25, New DOHS, Mohakhali, Dhaka 1206 |
-| 396 | ThemeXpert | — | — | Joomla, PHP, Laravel, Codeigniter JavaScript, React. | [Website](<https://www.themexpert.com/>) | — | Level-12, Suite-1202, SEL HUQ SKYPARK, 23/2 Mirpur Road, Dhaka 1207. |
-| 397 | Therap (BD) Ltd. | Associate Software Engineer | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 398 | Therap (BD) Ltd. | Associate Training and Content Specialist | ৳40,001–৳50,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 399 | Therap (BD) Ltd. | Associate Software Engineer, QA | ৳40,001–৳50,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 400 | Therap (BD) Ltd. | Software Engineer, QA | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 401 | Therap (BD) Ltd. | DevOps | ৳50,001–৳60,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 402 | Therap (BD) Ltd. | Associate Database Engineer | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
-| 403 | THT-Space Electrical Company Ltd. | Embedded Software Engineer | ৳50,001–৳60,000 | — | — | — | — |
-| 404 | TigerIT Bangladesh Ltd. | Senior Software Engineer | ৳90,000–৳150,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
-| 405 | TigerIT Bangladesh Ltd. | Software Engineer QA | ৳30,001–৳60,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
-| 406 | TigerIT Bangladesh Ltd. | Software Engineer | ৳120,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
-| 407 | Tikweb Bangladesh | Software Engineer in Test | ৳40,001–৳50,000 | — | — | — | — |
-| 408 | Tiller | Jr. Software Engineer | ৳20,001–৳30,000 | — | — | — | — |
-| 409 | TimeTackle (US) | — | — | Java, Springboot, React, JavaScript | [Website](<https://www.timetackle.com/>) | — | Remote from Bangladesh |
-| 410 | TNC GLOBAL LTD | Junior Backend Developer | ৳30,001–৳40,000 | — | — | — | — |
-| 411 | Triva It Limited | — | — | Graphic Design, UI/UX, Motion Graphics, Web Design | [Website](<https://www.trivaitltd.com/>) | — | 38/1/1 Vagolpur Lane, Hazaribagh Park, Dhaka 1205 |
-| 412 | TruckLagbe | Junior Software Engineer | ৳30,001–৳40,000 | JavaScript, Node, Angular, Flutter, SQL, PostgreSQL | [Website](<https://trucklagbe.com>) | — | House 221 (3rd Floor), Road 15, New DOHS, Mohakhali, Dhaka – 1206, Bangladesh |
-| 413 | Twinbit Limited | Software Engineer (iOS) | ৳20,001–৳30,000 | — | — | — | — |
-| 414 | United Group | Junior Software Engineer | ৳20,001–৳30,000 | — | — | — | — |
-| 415 | UPAY (UCB Fintech) | SQA Engineer | ৳40,001–৳50,000 | Blockchain, Python, Django, Flask, JavaScript, React, Node, Android, iOS | [Website](<https://www.upaybd.com/>) | — | Level 16, Plot-CWS(A)-1, Road-34, Gulshan Avenue, Dhaka-1212, Dhaka, 1212, Bangladesh |
-| 416 | Vantage Labs (USA) | — | — | Java, PHP, AngularJS | [Website](<https://www.vantage.com/>)<br>[Facebook](<https://www.facebook.com/VantageLabsDhaka/>) | — | 6th Floor, Dynasty Tower, Begum Rokeya Avenue, Mirpur 11, Dhaka, Bangladesh |
-| 417 | Vivasoft Limited | Jr. Software Engineer | ৳25,000–৳32,000 | Java, C#, React.js, GoLang, Python, Flutter | [Website](<https://www.vivasoftltd.com/>)<br>[Facebook](<https://www.facebook.com/VivasoftLtd>) | [LinkedIn](<https://www.linkedin.com/company/vivasoftltd/>) | Floor 16, Ahmed Tower, 28, 30, Kemal Ataturk Ave, Banani, Dhaka 1213 |
-| 418 | Vivasoft Limited | Software Engineer L-1 | ৳60,001–৳70,000 | Java, C#, React.js, GoLang, Python, Flutter | [Website](<https://www.vivasoftltd.com/>)<br>[Facebook](<https://www.facebook.com/VivasoftLtd>) | [LinkedIn](<https://www.linkedin.com/company/vivasoftltd/>) | Floor 16, Ahmed Tower, 28, 30, Kemal Ataturk Ave, Banani, Dhaka 1213 |
-| 419 | Voyage AI | Quality Assurance Engineer | ৳130,000–৳150,000 | — | — | — | — |
-| 420 | Wafi Solutions. | SQA Engineer | ৳30,001–৳40,000 | ASP.NET, .NET Core, Django | [Website](<https://www.wafisolutions.com/>) | — | House #313, Road #21, Mohakhali DOHS, Dhaka, Bangladesh |
-| 421 | Walton Hi-Tech Industries Ltd. | — | — | PHP, Java, Spring, Android ReactJS, VueJS | [Website](<https://waltonbd.com/>) | — | Chandra, Kaliakoir, Gazipur |
-| 422 | weDevs Ltd | Junior Software Engineer | ৳40,001–৳50,000 | PHP, WordPress, VueJs , Flutter | [Website](<https://wedevs.com>) | — | Level-3, House-1005, Avenue-11, Road-09, Mirpur DOHS, Dhaka 1216, Bangladesh |
-| 423 | Welldev (Switzerland) | Junior QA Engineer | ৳40,001–৳50,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
-| 424 | Welldev (Switzerland) | Junior Software Engineer | ৳50,001–৳60,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
-| 425 | Welldev (Switzerland) | Software Engineer | ৳60,001–৳100,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
-| 426 | Welldev (Switzerland) | Trainee Software Engineer | ৳40,001–৳50,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
-| 427 | Welldev (Switzerland) | Senior QA Engineer | ৳50,001–৳60,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
-| 428 | Widespace (Sweden) | — | — | Java | [Website](<https://www.widespace.com/>)<br>[Facebook](<https://www.facebook.com/WidespaceMobile>)<br>[Twitter](<https://twitter.com/WidespaceMobile>) | [LinkedIn](<https://www.linkedin.com/company/widespace-ab>) | — |
-| 429 | Workspace InfoTech Limited | — | — | Java, Spring, Python, Django, Angular, ReactJS | [Website](<https://www.workspaceit.com>) | — | House-16, Road-12, Nikunja-2. (Ground & 1st floor), Nikunja-2, Khilkhet, Dhaka-1229 |
-| 430 | WPCommerz | — | — | PHP, Laravel, WordPress, JavaScript, Vue.js, ReactJS | [Website](<https://wpcommerz.com/>) | — | Mirpur 12, Dhaka |
-| 431 | WPDeveloper | — | — | PHP, Laravel, WordPress, JavaScript, Vue.js, ReactJS | [Website](<https://wpdeveloper.com>) | — | House 592, Road 8 Avenue 5, Dhaka |
-| 432 | WPPOOL | Junior SQA Engineer | ৳30,001–৳40,000 | — | — | — | — |
-| 433 | Xeon Technology Ltd. | Junior Software Engineer | ৳0–৳10,000 | — | — | — | — |
-| 434 | Xeon Technology Ltd. | Software Engineer 1 | ৳10,001–৳20,000 | — | — | — | — |
-| 435 | Xpeed Studio | — | — | Joomla, WordPress, Drupal, JavaScript, PHP, HTML, CSS | [Website](<https://xpeedstudio.com/>) | — | Amigo 14 Square, House No :59/C-61/C Suite No : B-2, Level-2, Asad Avenue, Dhaka 1207 |
-| 436 | XpeedLab | — | — | nodeJS, ReactJS, Angular, Java, Flutter, MongoDB | [Website](<https://xpeedlab.tech/>) | — | 1207, Mohammadia Housing Ltd, Road: 7, Dhaka 1207 |
-| 437 | YOTECH Limited | — | — | JavaScript, Node, Angular, React, Next, MongoDB, Android, Flutter, iOS | [Website](<https://www.yotech.ltd>) | — | Bangladesh Office9/A-2 8th floor, Ananda Tower Shopping Complex, Dhupadighir Uttor Par, Sylhet. |
-| 438 | Zaynax Limited | — | — | JavaScript, Node, React, Next, MongoDB, Android, iOS | [Website](<http://www.zaynax.com>) | — | House 3, Road 20, Gulshan Circle 1, Bashati Dream Apartment, Suite A-7, 7th Floor, Dhaka 1212 |
+| 350 | Shomoy (ATAULLAH Digital) | — | — | Next.js, TypeScript, Python, n8n, Docker, LLM, Voice AI | [Website](<https://www.shomoy.io/>) | [LinkedIn](<https://www.linkedin.com/company/shomoy-software/>) | Dhaka, Bangladesh |
+| 351 | Shopup | — | — | JavaScript, Node, React, Ruby on Rails, MongoDB, MySQL, Flutter, AWS, Docker | [Website](<https://shopup.com.bd/>) | — | B112, Road 06, Mohakhali DOHS, Dhaka-1206 |
+| 352 | Silicon Orchard Limited | Junior SQA Engineer | ৳20,001–৳30,000 | PHP, NodeJS, ReactJS, Blockchain, Android, iOS | [Website](<https://www.siliconorchard.com/>) | — | House 01, Avenue 01, Block D, Section 11, Mirpur, Dhaka 1216, Bangladesh |
+| 353 | Singularity Limited | — | — | Web and Mobile application, Virtual, Augmented and Mixed Reality, Motion Graphics, Animation, Visual Effects | [Website](<https://singularitybd.com/>)<br>[Facebook](<https://www.facebook.com/singularity.ltd/>) | [LinkedIn](<https://www.linkedin.com/company/singularity-limited/>) | 138/1, Level 4, Tejgaon I/A, Dhaka 1208, Bangladesh |
+| 354 | SJ Innovation | — | — | React, Objective C, Java, Kotlin, Flutter, Swift, Blockchain | [Website](<https://sjinnovation.com>) | — | House-281/A (Level-1),<br>Road-19/C, New DOHS, Mohakhali, Dhaka-1206 |
+| 355 | SoftBD Ltd. | — | — | Unknown | [Website](<https://softbdltd.com/>) | — | 8th, 11th & 13th Floor, 52/1 Hasan Holdings, New Eskaton Road |
+| 356 | SOFTBOFFIN | — | — | PHP, Laravel, Wordpress, Reactjs, NextJS | [Website](<https://www.softboffin.com>) | — | Vaivai Market, Challabon,Dakshinkhan, Dhaka |
+| 357 | Software Lighthouse | — | — | Go, Flutter, Android, iOS, Unity, Firebase, PostgresSQL, JavaScript, Oracle, Node, PHP, MySQL, WordPress | [Website](<https://softlh.com>)<br>[Facebook](<https://www.facebook.com/softlh2020>)<br>[Basis](<https://basis.org.bd/company-profile/23-04-021>) | [linkedin](<https://www.linkedin.com/company/91137876/>) | https://maps.app.goo.gl/zzyezJTjAi7hVZt89[Flat#1-B, House#12, Road# 2/A, Diabari, Uttara, Dhaka - 1230, Bangladesh].  01758561131 |
+| 358 | SoftwarePeople | — | — | .Net, Java, Spring, Hibernate, AngularJS | [Facebook](<https://www.facebook.com/softwarepeoplewpp>) | — | 3rd Floor, House 76/A, Road 11, Banani, Dhaka |
+| 359 | Softzino Technologies | — | — | Android, iOS, React, React Native, JavaScript, Vue, Flutter | [Website](<https://softzino.com/>) | — | House-50, Level-04, Road-03, Sector-11, Uttara, Dhaka-1230 |
+| 360 | Sonali Polaris FT Limited | — | — | Java, Oracle | [Website](<http://www.spftl.com>) | — | Abedin Tower (7th Floor), 35 Kamal Ataturk Avenue, Banani C/A I Dhaka – 1213, 35 Kemal Ataturk Ave, Dhaka |
+| 361 | SouthTech | — | — | .Net, Java Spring, Android, AngularJS, Visual Basic | [Website](<https://www.southtechgroup.com/>) | [LinkedIn](<https://www.linkedin.com/company/southtechgroup/>) | Dhaka Square, Plot 1, Road 13, Sector 1, Uttara, Dhaka 1230 |
+| 362 | SovWare | — | — | PHP, Laravel, WordPress, JavaScript, ReactJS, Flutter | [Website](<https://www.sovware.com/>) | [LinkedIn](<https://www.linkedin.com/company/sovware/>) | 139, TPL Complex, Signboard, Narayanganj |
+| 363 | SPeeddigit PVT.Ltd | — | — | PHP, Laravel, Wordpress, Reactjs, NextJS | [Website](<https://www.speeddigit.com>) | — | House: 8, Road: 13/A, Sector: 06, Uttara, Dhaka 1230 |
+| 364 | Spring Rain IT | — | — | JavaScript, Node, React, React Native, Android | [Website](<https://springrainit.com>) | — | 7th Floor, Commercial Cove, House 56/C , Road 132, Dhaka 1212, Bangladesh. |
+| 365 | Square Health Ltd. | — | — | Java, Angular, React, Android | [Website](<https://career.squarehealth.com.bd/>) | — | House 18, Road 13, Uttara (Sector 7) Dhaka 1230, Bangladesh |
+| 366 | SSL Wireless | Software Specialist | ৳70,001–৳80,000 | Java, JavaScript, PHP, Laravel, MySQL, JavaScript | [Website](<https://www.sslwireless.com/>) | — | 93 B, New Eskaton Road, Dhaka-1000, Bangladesh |
+| 367 | Startise | UI/UX Designer | ৳30,000–৳50,000 | — | — | — | — |
+| 368 | Startise | Technical Support Engineer | ৳30,000–৳50,000 | — | — | — | — |
+| 369 | Startise | Product Designer | ৳40,000–৳60,000 | — | — | — | — |
+| 370 | Startise | Copywriter | ৳25,000–৳40,000 | — | — | — | — |
+| 371 | Startise | Paid Media Executive | ৳30,000–৳50,000 | — | — | — | — |
+| 372 | Strativ BD Ltd. | Software Engineer (Mid II) | ৳60,001–৳70,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
+| 373 | Strativ BD Ltd. | Intern (Frontend / Backend / SQA) | ৳12,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
+| 374 | Strativ BD Ltd. | Junior Software Engineer | ৳25,000–৳35,000 | Python, Django, JavaScript, React, React Native, VueJS, NodeJS, PHP, Magento, WordPress, Android | [Website](<https://strativ.se/en/>) | — | House: 684, Avenue: 06, Road: 9, Dhaka 1216, Bangladesh |
+| 375 | Streams Tech Inc. | Software QA Engineer | ৳60,001–৳70,000 | ArcGIS-ESRI, AngularJS, .Net, SQL, MongoDB | [Website](<https://streamstech.com.bd>) | — | House No 16, Suite F4 & F3, 23/B Road No 23/B, Dhaka 1213 |
+| 376 | Streams Tech Inc. | Associate Software Engineer | ৳40,001–৳50,000 | ArcGIS-ESRI, AngularJS, .Net, SQL, MongoDB | [Website](<https://streamstech.com.bd>) | — | House No 16, Suite F4 & F3, 23/B Road No 23/B, Dhaka 1213 |
+| 377 | SupreoX Ltd | WordPress Developer Intern | ৳0–৳10,000 | — | — | — | — |
+| 378 | Systems Solutions & Development Technologies Ltd. (SSD-TECH) | — | — | C/C++, PHP, MySQL, Java, Node JS, Big Data, HTML, CSS, Linux | [Website](<https://ssd-tech.io/>) | — | Uday Tower, Level 12, 57 & 57/A, Gulshan Avenue, Dhaka-1212, Bangladesh |
+| 379 | TAPPWARE Solutions Limited | — | — | PHP, CakePHP, Laravel, RabbitMQ, .NET, C#, Django, Java, J2EE, Spring, WordPress, MySQL, MongoDB, PostgreSQL, SQL Server, Oracle, SCSS, LESS, jQuery, VueJS, Android, Ionic, Flutter | [Website](<https://tappware.com/>) | — | SEL Trident Tower ( 14th Floor), 57, Purana Paltan Line, VIP Road, Dhaka, Bangladesh. |
+| 380 | TechCare | — | — | Android, Java, Node | [Website](<https://www.techcarebd.com/>)<br>[Facebook](<https://www.facebook.com/techcarebd/>) | — | 450/A, Road 6A, Avenue 6, Mirpur DOHS, Dhaka 1216, Bangladesh |
+| 381 | TechFlix | — | — | Web development, hosting, google ads, ERP solutions | [Website](<https://www.techflixbd.com>) | — | 6100, Rajshahi |
+| 382 | TechForing Ltd | Jr. Backend Engineer | ৳20,001–৳30,000 | — | — | — | — |
+| 383 | Technext Limited | — | — | HTML, CSS, JavaScript, Bootstrap , React , Next.js , .net core | [Website](<https://technext.it/>) | — | Dhaka Branch : 1/C Shyamoli Rd 1, Dhaka 1216 , Sylhet Branch : Medical Road, Kajolshah, Sylhet - 3100, Bangladesh. (google maps : 24°54'02.9"N 91°51'20.0"E) |
+| 384 | Technohaven Company Limited | — | — | NodeJS, Angular, Rust, React, Android, iOS, Machine Learning, Blockchain | [Website](<https://technohaven.com>) | — | Seleena Bhaban, House #169 (6th Floor), Road #03, Mohakhali DOHS, Dhaka 1206 |
+| 385 | TechnoNext | Software Engineer | ৳40,001–৳70,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
+| 386 | TechnoNext | Jr. SQA Engineer | ৳20,001–৳30,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
+| 387 | TechnoNext | Junior Software Engineer | ৳30,001–৳40,000 | JavaScript, React, Golang, DevOps, Flutter | [Website](<https://www.digigate360.com/>) | — | House-97, Sohrawardi Avenue, Baridhara Diplomatic Zone, Dhaka-1212 |
+| 388 | TechnoVista Limited | — | — | .NET, C#, Java, J2EE, Spring, PHP, Laravel, CodeIgniter, WordPress, MySQL, PostgreSQL, SQL Server, Oracle, HTML, SCSS, LESS, jQuery, VueJS, Android, Ionic | [Website](<https://technovista.com.bd/>) | — | House: 4, Road: 9/B, Nikunja–1, Khilkhet, Dhaka, Bangladesh. |
+| 389 | Techsist Limited | UI/UX Designer | ৳20,001–৳30,000 | — | — | — | — |
+| 390 | Tekarsh | Junior Software QA Engineer | ৳20,001–৳30,000 | Java, Spring, JavaScript | [Website](<https://tekarsh.com>) | — | House# 259, Level-2, Road# 19, Dhaka 1206 |
+| 391 | Tekarsh | Software QA Engineer | ৳40,001–৳50,000 | Java, Spring, JavaScript | [Website](<https://tekarsh.com>) | — | House# 259, Level-2, Road# 19, Dhaka 1206 |
+| 392 | Telcobright Limited | — | — | Java, Springboot, C#, .Net, JavaScript(React), Android | [Facebook](<https://www.facebook.com/telcobright>) | [LinkedIn](<https://www.linkedin.com/company/telcobright-limited/>) | Venus Complex (Level 5), Middle Badda, Dhaka-1212, Bangladesh |
+| 393 | Telenor Health A\\S | — | — | PHP(Laravel, Drupal), Nodejs(Express, Socket.io), JavaScript(React), Python(Django), iOS, Android | [Website](<https://telenorhealth.com>) | — | House No. 257, Block- B, Road 1, Bashundhara R/A, Dhaka-1229 |
+| 394 | Tero Labs | Engineer | ৳120,000–৳150,000 | — | — | — | — |
+| 395 | Themefic | WordPress Developer | ৳40,001–৳50,000 | — | — | — | — |
+| 396 | Themeperch Limited | — | — | HTML, CSS, Bootstrap, Tailwind CSS, JavaScript, React, Next js, PHP, WordPress | [Website](<https://themeperch.net>) | — | House 346 (2nd floor), Road 25, New DOHS, Mohakhali, Dhaka 1206 |
+| 397 | ThemeXpert | — | — | Joomla, PHP, Laravel, Codeigniter JavaScript, React. | [Website](<https://www.themexpert.com/>) | — | Level-12, Suite-1202, SEL HUQ SKYPARK, 23/2 Mirpur Road, Dhaka 1207. |
+| 398 | Therap (BD) Ltd. | Associate Software Engineer | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 399 | Therap (BD) Ltd. | Associate Training and Content Specialist | ৳40,001–৳50,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 400 | Therap (BD) Ltd. | Associate Software Engineer, QA | ৳40,001–৳50,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 401 | Therap (BD) Ltd. | Software Engineer, QA | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 402 | Therap (BD) Ltd. | DevOps | ৳50,001–৳60,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 403 | Therap (BD) Ltd. | Associate Database Engineer | ৳60,001–৳70,000 | Java, J2EE | [Website](<https://therap.recruiterbox.com/>) | [LinkedIn](<https://www.linkedin.com/company/therapbd/>) | House 47, Road 4, Block C, Banani, Dhaka 1213 |
+| 404 | THT-Space Electrical Company Ltd. | Embedded Software Engineer | ৳50,001–৳60,000 | — | — | — | — |
+| 405 | TigerIT Bangladesh Ltd. | Senior Software Engineer | ৳90,000–৳150,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
+| 406 | TigerIT Bangladesh Ltd. | Software Engineer QA | ৳30,001–৳60,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
+| 407 | TigerIT Bangladesh Ltd. | Software Engineer | ৳120,000 | Java | [Website](<https://www.tigerit.com/>) | [LinkedIn](<https://www.linkedin.com/company/tigerit-bangladesh-limited/>) | House 21, Road 28, Block-K, Banani Model Town, Dhaka, 1213, Bangladesh |
+| 408 | Tikweb Bangladesh | Software Engineer in Test | ৳40,001–৳50,000 | — | — | — | — |
+| 409 | Tiller | Jr. Software Engineer | ৳20,001–৳30,000 | — | — | — | — |
+| 410 | TimeTackle (US) | — | — | Java, Springboot, React, JavaScript | [Website](<https://www.timetackle.com/>) | — | Remote from Bangladesh |
+| 411 | TNC GLOBAL LTD | Junior Backend Developer | ৳30,001–৳40,000 | — | — | — | — |
+| 412 | Triva It Limited | — | — | Graphic Design, UI/UX, Motion Graphics, Web Design | [Website](<https://www.trivaitltd.com/>) | — | 38/1/1 Vagolpur Lane, Hazaribagh Park, Dhaka 1205 |
+| 413 | TruckLagbe | Junior Software Engineer | ৳30,001–৳40,000 | JavaScript, Node, Angular, Flutter, SQL, PostgreSQL | [Website](<https://trucklagbe.com>) | — | House 221 (3rd Floor), Road 15, New DOHS, Mohakhali, Dhaka – 1206, Bangladesh |
+| 414 | Twinbit Limited | Software Engineer (iOS) | ৳20,001–৳30,000 | — | — | — | — |
+| 415 | United Group | Junior Software Engineer | ৳20,001–৳30,000 | — | — | — | — |
+| 416 | UPAY (UCB Fintech) | SQA Engineer | ৳40,001–৳50,000 | Blockchain, Python, Django, Flask, JavaScript, React, Node, Android, iOS | [Website](<https://www.upaybd.com/>) | — | Level 16, Plot-CWS(A)-1, Road-34, Gulshan Avenue, Dhaka-1212, Dhaka, 1212, Bangladesh |
+| 417 | Vantage Labs (USA) | — | — | Java, PHP, AngularJS | [Website](<https://www.vantage.com/>)<br>[Facebook](<https://www.facebook.com/VantageLabsDhaka/>) | — | 6th Floor, Dynasty Tower, Begum Rokeya Avenue, Mirpur 11, Dhaka, Bangladesh |
+| 418 | Vivasoft Limited | Jr. Software Engineer | ৳25,000–৳32,000 | Java, C#, React.js, GoLang, Python, Flutter | [Website](<https://www.vivasoftltd.com/>)<br>[Facebook](<https://www.facebook.com/VivasoftLtd>) | [LinkedIn](<https://www.linkedin.com/company/vivasoftltd/>) | Floor 16, Ahmed Tower, 28, 30, Kemal Ataturk Ave, Banani, Dhaka 1213 |
+| 419 | Vivasoft Limited | Software Engineer L-1 | ৳60,001–৳70,000 | Java, C#, React.js, GoLang, Python, Flutter | [Website](<https://www.vivasoftltd.com/>)<br>[Facebook](<https://www.facebook.com/VivasoftLtd>) | [LinkedIn](<https://www.linkedin.com/company/vivasoftltd/>) | Floor 16, Ahmed Tower, 28, 30, Kemal Ataturk Ave, Banani, Dhaka 1213 |
+| 420 | Voyage AI | Quality Assurance Engineer | ৳130,000–৳150,000 | — | — | — | — |
+| 421 | Wafi Solutions. | SQA Engineer | ৳30,001–৳40,000 | ASP.NET, .NET Core, Django | [Website](<https://www.wafisolutions.com/>) | — | House #313, Road #21, Mohakhali DOHS, Dhaka, Bangladesh |
+| 422 | Walton Hi-Tech Industries Ltd. | — | — | PHP, Java, Spring, Android ReactJS, VueJS | [Website](<https://waltonbd.com/>) | — | Chandra, Kaliakoir, Gazipur |
+| 423 | weDevs Ltd | Junior Software Engineer | ৳40,001–৳50,000 | PHP, WordPress, VueJs , Flutter | [Website](<https://wedevs.com>) | — | Level-3, House-1005, Avenue-11, Road-09, Mirpur DOHS, Dhaka 1216, Bangladesh |
+| 424 | Welldev (Switzerland) | Junior QA Engineer | ৳40,001–৳50,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
+| 425 | Welldev (Switzerland) | Junior Software Engineer | ৳50,001–৳60,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
+| 426 | Welldev (Switzerland) | Software Engineer | ৳60,001–৳100,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
+| 427 | Welldev (Switzerland) | Trainee Software Engineer | ৳40,001–৳50,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
+| 428 | Welldev (Switzerland) | Senior QA Engineer | ৳50,001–৳60,000 | Ruby on Rails, Android, iOS, ReactJS | [Website](<https://www.welldev.io/>) | [LinkedIn](<https://www.linkedin.com/company/welldevintl/>) | 546/2 Rd No 13, Baridhara, Dhaka |
+| 429 | Widespace (Sweden) | — | — | Java | [Website](<https://www.widespace.com/>)<br>[Facebook](<https://www.facebook.com/WidespaceMobile>)<br>[Twitter](<https://twitter.com/WidespaceMobile>) | [LinkedIn](<https://www.linkedin.com/company/widespace-ab>) | — |
+| 430 | Workspace InfoTech Limited | — | — | Java, Spring, Python, Django, Angular, ReactJS | [Website](<https://www.workspaceit.com>) | — | House-16, Road-12, Nikunja-2. (Ground & 1st floor), Nikunja-2, Khilkhet, Dhaka-1229 |
+| 431 | WPCommerz | — | — | PHP, Laravel, WordPress, JavaScript, Vue.js, ReactJS | [Website](<https://wpcommerz.com/>) | — | Mirpur 12, Dhaka |
+| 432 | WPDeveloper | — | — | PHP, Laravel, WordPress, JavaScript, Vue.js, ReactJS | [Website](<https://wpdeveloper.com>) | — | House 592, Road 8 Avenue 5, Dhaka |
+| 433 | WPPOOL | Junior SQA Engineer | ৳30,001–৳40,000 | — | — | — | — |
+| 434 | Xeon Technology Ltd. | Junior Software Engineer | ৳0–৳10,000 | — | — | — | — |
+| 435 | Xeon Technology Ltd. | Software Engineer 1 | ৳10,001–৳20,000 | — | — | — | — |
+| 436 | Xpeed Studio | — | — | Joomla, WordPress, Drupal, JavaScript, PHP, HTML, CSS | [Website](<https://xpeedstudio.com/>) | — | Amigo 14 Square, House No :59/C-61/C Suite No : B-2, Level-2, Asad Avenue, Dhaka 1207 |
+| 437 | XpeedLab | — | — | nodeJS, ReactJS, Angular, Java, Flutter, MongoDB | [Website](<https://xpeedlab.tech/>) | — | 1207, Mohammadia Housing Ltd, Road: 7, Dhaka 1207 |
+| 438 | YOTECH Limited | — | — | JavaScript, Node, Angular, React, Next, MongoDB, Android, Flutter, iOS | [Website](<https://www.yotech.ltd>) | — | Bangladesh Office9/A-2 8th floor, Ananda Tower Shopping Complex, Dhupadighir Uttor Par, Sylhet. |
+| 439 | Zaynax Limited | — | — | JavaScript, Node, React, Next, MongoDB, Android, iOS | [Website](<http://www.zaynax.com>) | — | House 3, Road 20, Gulshan Circle 1, Bashati Dream Apartment, Suite A-7, 7th Floor, Dhaka 1212 |
 
 ## Contributing
 
